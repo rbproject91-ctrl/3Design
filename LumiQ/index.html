@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LumiQ - Agencia de diseño creativo. Cada diseño hecho a tu medida. Identidad de marca, packaging, UX y más.">
+    <title>LumiQ — Diseño Creativo a Tu Medida</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="custom-cursor-active">
+    
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- ===================== NAVBAR ===================== -->
+    <header class="navbar" id="navbar">
+        <div class="navbar-inner">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-text">LumiQ</span>
+                <span class="logo-dot"></span>
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#servicios" class="nav-link">Servicios</a>
+                <a href="#projects" class="nav-link">Proyectos</a>
+                <a href="#testimonials" class="nav-link">Testimonios</a>
+                <a href="#contact" class="nav-link">Contacto</a>
+            </nav>
+            <a href="#contact" class="nav-cta">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M197.58,129.06,146,110l-19-51.62a15.92,15.92,0,0,0-29.88,0L78,110l-51.62,19a15.92,15.92,0,0,0,0,29.88L78,178l19,51.62a15.92,15.92,0,0,0,29.88,0L146,178l51.62-19a15.92,15.92,0,0,0,0-29.88Z"/></svg>
+                <span>Empieza Ahora</span>
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile menu overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav">
+            <a href="#servicios" class="mobile-link">Servicios</a>
+            <a href="#projects" class="mobile-link">Proyectos</a>
+        </nav>
+    </div>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg blob-container" id="blob-container">
+            <svg style="position: absolute; width: 0; height: 0;">
+                <filter id="blob-filter">
+                    <feGaussianBlur in="SourceGraphic" result="blur" stdDeviation="30" />
+                    <feColorMatrix in="blur" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 35 -10" />
+                </filter>
+            </svg>
+            <div class="blob-main" style="filter: url(#blob-filter);">
+                <div class="blob" id="blob-0" style="width: 120px; height: 120px; border-radius: 50%; background-color: #5227FF; opacity: 0.6; box-shadow: 10px 10px 5px 0 rgba(0,0,0,0.75);">
+                    <div class="inner-dot" style="width: 40px; height: 40px; top: 40px; left: 40px; background-color: rgba(255,255,255,0.8); border-radius: 50%;"></div>
+                </div>
+                <div class="blob" id="blob-1" style="width: 250px; height: 250px; border-radius: 50%; background-color: #5227FF; opacity: 0.6; box-shadow: 10px 10px 5px 0 rgba(0,0,0,0.75);">
+                    <div class="inner-dot" style="width: 70px; height: 70px; top: 90px; left: 90px; background-color: rgba(255,255,255,0.8); border-radius: 50%;"></div>
+                </div>
+                <div class="blob" id="blob-2" style="width: 150px; height: 150px; border-radius: 50%; background-color: #5227FF; opacity: 0.6; box-shadow: 10px 10px 5px 0 rgba(0,0,0,0.75);">
+                    <div class="inner-dot" style="width: 50px; height: 50px; top: 50px; left: 50px; background-color: rgba(255,255,255,0.8); border-radius: 50%;"></div>
+                </div>
+            </div>
+            <div class="hero-noise"></div>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content" style="position: relative; z-index: 10;">
+            <div class="hero-badge" data-animate="fade-up">
+                <span class="badge-dot"></span>
+                <span>Creando Diseños auténticos que identifican</span>
+            </div>
+            <h1 class="hero-title" data-animate="fade-up" data-delay="100">
+                Cada diseño<br>hecho a tu medida
+            </h1>
+            <p class="hero-subtitle" data-animate="fade-up" data-delay="200">
+                Eleva tu marca con una identidad totalmente personalizada. 
+                Muestra tu historia, tus sueños con experiencias visuales 
+                y soluciones de diseño.
+            </p>
+            <div class="hero-buttons" data-animate="fade-up" data-delay="300">
+                <a href="#contact" class="btn-glow">
+                    <span class="btn-glow-bg"></span>
+                    <span class="btn-glow-text">Empieza Ahora</span>
+                    <span class="btn-glow-shine"></span>
+                </a>
+                <a href="#projects" class="btn-glow">
+                    <span class="btn-glow-bg"></span>
+                    <span class="btn-glow-text">Observa los proyectos</span>
+                    <span class="btn-glow-shine"></span>
+                </a>
+            </div>
+            <div class="hero-scroll" data-animate="fade-up" data-delay="400">
+                <span>Scroll down</span>
+                <div class="scroll-line"></div>
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+                <div class="scroll-line"></div>
+                <span>Observa los proyectos</span>
+            </div>
+        </div>
+        <!-- Logo marquee -->
+        <div class="logo-marquee" data-animate="fade-up" data-delay="500">
+            <div class="marquee-track">
+                <div class="marquee-content">
+                    <span class="client-logo">Spotify</span>
+                    <span class="client-logo">Notion</span>
+                    <span class="client-logo">Figma</span>
+                    <span class="client-logo">Linear</span>
+                    <span class="client-logo">Vercel</span>
+                    <span class="client-logo">Spotify</span>
+                    <span class="client-logo">Notion</span>
+                    <span class="client-logo">Figma</span>
+                    <span class="client-logo">Linear</span>
+                    <span class="client-logo">Vercel</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PROJECTS MASONRY ===================== -->
+    <section class="projects-masonry" id="projects-masonry">
+        <div class="masonry-container" data-animate="scale-in">
+            <div class="masonry-grid">
+                <div class="masonry-col">
+                    <a href="#" class="masonry-card" target="_blank" rel="noopener">
+                        <img src="https://framerusercontent.com/images/GkhJfmw17Q5eehve51WR25Ijjnk.png?width=880&height=661" alt="Proyecto de diseño de marca" loading="lazy">
+                        <div class="masonry-overlay">
+                            <span>Ver Caso de Estudio</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg>
+                        </div>
+                    </a>
+                    <a href="#" class="masonry-card" target="_blank" rel="noopener">
+                        <img src="https://framerusercontent.com/images/En1SV0rP485Zf5WOrpnHl3Nz658.png?width=960&height=1200" alt="Diseño de empaque premium" loading="lazy">
+                        <div class="masonry-overlay">
+                            <span>Ver Caso de Estudio</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg>
+                        </div>
+                    </a>
+                    <a href="#" class="masonry-card" target="_blank" rel="noopener">
+                        <img src="https://framerusercontent.com/images/bed888CTflXNK3KFX1R7VhRMtE.png?width=933&height=1200" alt="Identidad visual de marca" loading="lazy">
+                        <div class="masonry-overlay">
+                            <span>Ver Caso de Estudio</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg>
+                        </div>
+                    </a>
+                </div>
+                <div class="masonry-col">
+                    <a href="#" class="masonry-card" target="_blank" rel="noopener">
+                        <img src="https://framerusercontent.com/images/jlIAaI4caPj3oVLaxetMd2RvY.png?width=800&height=1200" alt="Diseño de producto" loading="lazy">
+                        <div class="masonry-overlay">
+                            <span>Ver Caso de Estudio</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg>
+                        </div>
+                    </a>
+                    <a href="#" class="masonry-card" target="_blank" rel="noopener">
+                        <img src="https://framerusercontent.com/images/MM7F7DNjn9gGQjHqbiowegENsRY.png?width=960&height=1200" alt="Diseño de mockup" loading="lazy">
+                        <div class="masonry-overlay">
+                            <span>Ver Caso de Estudio</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg>
+                        </div>
+                    </a>
+                    <a href="#" class="masonry-card" target="_blank" rel="noopener">
+                        <img src="https://framerusercontent.com/images/W7bXB4tsou7l5mHYU8sze3sBeg.png?width=933&height=1200" alt="Branding corporativo" loading="lazy">
+                        <div class="masonry-overlay">
+                            <span>Ver Caso de Estudio</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="masonry-footer">
+                <a href="#projects" class="masonry-link">Todos los proyectos</a>
+                <a href="#contact" class="btn-glow btn-sm">
+                    <span class="btn-glow-bg"></span>
+                    <span class="btn-glow-text">Contáctanos</span>
+                    <span class="btn-glow-shine"></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="about" id="about-me">
+        <div class="about-container">
+            <div class="about-content">
+                <h2 class="section-title" data-animate="fade-up">Conoce LumiQ</h2>
+                <div class="about-text" data-animate="fade-up" data-delay="100">
+                    <p>Somos una empresa que empezó como estudiantes de química farmacéutica apasionados por los diseños, hemos elevado la experiencia de diseño a un nivel donde tus sueños puedes visualizarlos en nosotros.</p>
+                </div>
+                <div class="about-divider"></div>
+                <div class="skills-grid" data-animate="fade-up" data-delay="200">
+                    <span class="skill-tag">Diseño de productos</span>
+                    <span class="skill-tag">Identidad de tu marca</span>
+                    <span class="skill-tag">UX Design</span>
+                    <span class="skill-tag">Publicidad</span>
+                    <span class="skill-tag">Marketing</span>
+                    <span class="skill-tag">Automatización de IA</span>
+                    <span class="skill-tag">Diseñamos lo que necesites</span>
+                </div>
+                <div class="about-divider"></div>
+            </div>
+            <div class="about-image" data-animate="fade-left">
+                <img src="https://framerusercontent.com/images/roWFLkzHAotwSx5UxGPxpxMeA.jpg?width=904&height=1200" alt="Equipo LumiQ" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== RECENT WORKS ===================== -->
+    <section class="recent-works" id="projects">
+        <div class="rw-header">
+            <div class="rw-title-row" data-animate="fade-up">
+                <h2 class="section-subtitle">Trabajos Recientes</h2>
+                <div class="rw-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 256 256" fill="white"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm37.66-85.66a8,8,0,0,1,0,11.32l-32,32a8,8,0,0,1-11.32,0l-32-32a8,8,0,0,1,11.32-11.32L120,148.69V88a8,8,0,0,1,16,0v60.69l18.34-18.35A8,8,0,0,1,165.66,130.34Z"/></svg>
+                </div>
+            </div>
+            <div class="rw-divider"></div>
+        </div>
+        <div class="carousel-wrapper" data-animate="fade-up" data-delay="100">
+            <div class="carousel" id="projectCarousel">
+                <div class="carousel-track">
+                    <div class="carousel-slide">
+                        <a href="#" class="project-card">
+                            <img src="https://framerusercontent.com/images/bed888CTflXNK3KFX1R7VhRMtE.png?width=933&height=1200" alt="Proyecto 1" loading="lazy">
+                            <div class="project-overlay">
+                                <span>Ver Caso de Estudio</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="carousel-slide">
+                        <a href="#" class="project-card">
+                            <img src="https://framerusercontent.com/images/JGI1jOpxUUfW0IRfPmx7eMGhc.png?width=686&height=1200" alt="Proyecto 2" loading="lazy">
+                            <div class="project-overlay">
+                                <span>Ver Caso de Estudio</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="carousel-slide">
+                        <a href="#" class="project-card">
+                            <img src="https://framerusercontent.com/images/fsFDlU7CKq0E96MXMN9fUXrNw.png?width=1200&height=801" alt="Proyecto 3" loading="lazy">
+                            <div class="project-overlay">
+                                <span>Ver Caso de Estudio</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="carousel-slide">
+                        <a href="#" class="project-card">
+                            <img src="https://framerusercontent.com/images/jlIAaI4caPj3oVLaxetMd2RvY.png?width=800&height=1200" alt="Proyecto 4" loading="lazy">
+                            <div class="project-overlay">
+                                <span>Ver Caso de Estudio</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="carousel-slide">
+                        <a href="#" class="project-card">
+                            <img src="https://framerusercontent.com/images/RYRvZnstUexQMOl8zRyrvDfDT0.png?width=800&height=1200" alt="Proyecto 5" loading="lazy">
+                            <div class="project-overlay">
+                                <span>Ver Caso de Estudio</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <button class="carousel-btn carousel-prev" id="carouselPrev" aria-label="Previous">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 256 256" fill="white"><path d="M168.49,199.51a12,12,0,0,1-17,17l-80-80a12,12,0,0,1,0-17l80-80a12,12,0,0,1,17,17L97,128Z"/></svg>
+                </button>
+                <button class="carousel-btn carousel-next" id="carouselNext" aria-label="Next">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 256 256" fill="white"><path d="M184.49,136.49l-80,80a12,12,0,0,1-17-17L159,128,87.51,56.49a12,12,0,1,1,17-17l80,80A12,12,0,0,1,184.49,136.49Z"/></svg>
+                </button>
+            </div>
+        </div>
+        <div class="rw-border"></div>
+    </section>
+
+    <!-- ===================== PROCESS ===================== -->
+    <section class="process" id="process">
+        <div class="process-container">
+            <div class="process-image" data-animate="fade-right">
+                <img src="https://framerusercontent.com/images/djbcRHCD89IflJ1okJAa1J65cuM.png?width=1200&height=600" alt="Proceso de diseño" loading="lazy">
+            </div>
+            <div class="process-content">
+                <div class="section-badge" data-animate="fade-up">
+                    <span class="badge-indicator"></span>
+                    <span>Proceso de diseño</span>
+                </div>
+                <h2 class="section-title" data-animate="fade-up" data-delay="100">Proceso</h2>
+                <p class="section-description" data-animate="fade-up" data-delay="150">
+                    Creando visuales audaces que inspiran y elevan marcas con un proceso reflexivo.
+                </p>
+                <div class="process-buttons" data-animate="fade-up" data-delay="200">
+                    <a href="#contact" class="btn-glow btn-sm">
+                        <span class="btn-glow-bg"></span>
+                        <span class="btn-glow-text">Agenda una Llamada</span>
+                        <span class="btn-glow-shine"></span>
+                    </a>
+                    <a href="#projects" class="btn-glow btn-sm">
+                        <span class="btn-glow-bg"></span>
+                        <span class="btn-glow-text">Ver Proyectos</span>
+                        <span class="btn-glow-shine"></span>
+                    </a>
+                </div>
+                <div class="process-divider"></div>
+                <div class="steps">
+                    <div class="step-card" data-animate="fade-up" data-delay="250">
+                        <div class="step-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 256 256" fill="currentColor" opacity="0.3"><path d="M232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Z"/></svg>
+                        </div>
+                        <div class="step-header">
+                            <h3>Define tu Visión</h3>
+                        </div>
+                        <div class="step-divider"></div>
+                        <p>Encuentra el plan perfecto adaptado a tus necesidades, ofreciendo el equilibrio adecuado de características, flexibilidad y valor para ayudarte a alcanzar tus objetivos sin esfuerzo.</p>
+                        <span class="step-number">1</span>
+                    </div>
+                    <div class="step-card" data-animate="fade-up" data-delay="350">
+                        <div class="step-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 256 256" fill="currentColor" opacity="0.3"><path d="M224,48H32A16,16,0,0,0,16,64V192a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V64A16,16,0,0,0,224,48Zm0,144H32V64H224V192ZM48,136a8,8,0,0,1,8-8H200a8,8,0,0,1,0,16H56A8,8,0,0,1,48,136Zm0-32a8,8,0,0,1,8-8H200a8,8,0,0,1,0,16H56A8,8,0,0,1,48,104Z"/></svg>
+                        </div>
+                        <div class="step-header">
+                            <h3>Envía tu Solicitud</h3>
+                        </div>
+                        <div class="step-divider"></div>
+                        <p>Envía fácilmente tus requerimientos de diseño a través de nuestro portal privado, asegurando un proceso fluido donde tu visión es entendida, refinada y llevada a la vida con precisión y creatividad.</p>
+                        <span class="step-number">2</span>
+                    </div>
+                    <div class="step-card" data-animate="fade-up" data-delay="450">
+                        <div class="step-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 256 256" fill="currentColor" opacity="0.3"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>
+                        </div>
+                        <div class="step-header">
+                            <h3>Proyecto Entregado</h3>
+                        </div>
+                        <div class="step-divider"></div>
+                        <p>Como equipo dedicado, garantizamos que tu proyecto se complete con gran precisión y se entregue en 2 a 3 días. Con gran atención al detalle y pasión por la calidad, materializamos tus ideas.</p>
+                        <span class="step-number">3</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section-border"></div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section class="services" id="servicios">
+        <div class="services-container">
+            <div class="services-header">
+                <div class="services-left">
+                    <div class="section-badge" data-animate="fade-up">
+                        <span class="badge-indicator"></span>
+                        <span>Servicios de Diseño</span>
+                    </div>
+                    <h2 class="section-title" data-animate="fade-up" data-delay="100">Servicios</h2>
+                    <p class="section-description" data-animate="fade-up" data-delay="150">
+                        Ayudamos a las empresas a destacar con identidades de marca y empaques que cautivan y convierten efectivamente.
+                    </p>
+                    <div class="skills-grid compact" data-animate="fade-up" data-delay="200">
+                        <span class="skill-tag">Diseño de Producto</span>
+                        <span class="skill-tag">Diseño de Identidad de Marca</span>
+                        <span class="skill-tag">Branding</span>
+                        <span class="skill-tag">Diseño de Empaque</span>
+                        <span class="skill-tag">Diseño de Mockups</span>
+                    </div>
+                    <div class="about-divider"></div>
+                    <div class="services-btns" data-animate="fade-up" data-delay="250">
+                        <a href="#contact" class="btn-glow btn-sm">
+                            <span class="btn-glow-bg"></span>
+                            <span class="btn-glow-text">Agenda una Llamada</span>
+                            <span class="btn-glow-shine"></span>
+                        </a>
+                        <a href="#projects" class="btn-glow btn-sm">
+                            <span class="btn-glow-bg"></span>
+                            <span class="btn-glow-text">Ver Proyectos</span>
+                            <span class="btn-glow-shine"></span>
+                        </a>
+                    </div>
+                    <div class="services-profile-img">
+                        <img src="https://framerusercontent.com/images/p6Im6dfknHAI0ig4NqDcO4WNpc.jpg?width=898&height=1200" alt="Diseño creativo" loading="lazy">
+                    </div>
+                </div>
+            </div>
+            <!-- Service Cards -->
+            <div class="service-cards">
+                <div class="service-cards-col">
+                    <div class="service-card" data-animate="fade-right">
+                        <div class="service-card-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 256 256" fill="white" opacity="0.3"><path d="M197.58,129.06,146,110l-19-51.62a15.92,15.92,0,0,0-29.88,0L78,110l-51.62,19a15.92,15.92,0,0,0,0,29.88L78,178l19,51.62a15.92,15.92,0,0,0,29.88,0L146,178l51.62-19a15.92,15.92,0,0,0,0-29.88Z"/></svg>
+                            <h4>Identidad de Marca</h4>
+                        </div>
+                        <div class="service-divider"></div>
+                        <p>Creamos identidades de marca únicas y memorables que resuenan con tu audiencia, desde logotipos hasta sistemas visuales, asegurando que cada punto de contacto refleje la esencia de tu marca.</p>
+                    </div>
+                    <div class="service-card" data-animate="fade-right" data-delay="100">
+                        <div class="service-card-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 256 256" fill="white" opacity="0.3"><path d="M224,48H32A16,16,0,0,0,16,64V192a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V64A16,16,0,0,0,224,48Z"/></svg>
+                            <h4>Diseño de Empaque</h4>
+                        </div>
+                        <div class="service-divider"></div>
+                        <p>Damos vida a tu marca a través de mockups de alta fidelidad, brindándote una vista previa clara y realista de cómo tu empaque y visuales destacarán en el mundo real.</p>
+                    </div>
+                </div>
+                <div class="service-cards-col">
+                    <div class="service-card" data-animate="fade-right" data-delay="200">
+                        <div class="service-card-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 256 256" fill="white" opacity="0.3"><path d="M232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Z"/></svg>
+                            <h4>Diseño de Marca</h4>
+                        </div>
+                        <div class="service-divider"></div>
+                        <p>Diseñamos empaques elegantes e impactantes que no solo lucen espectaculares, sino que también conectan con tus clientes ideales, convirtiendo la primera impresión en lealtad duradera.</p>
+                    </div>
+                    <div class="service-card" data-animate="fade-right" data-delay="300">
+                        <div class="service-card-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 256 256" fill="white" opacity="0.3"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>
+                            <h4>Diseño de Mockups</h4>
+                        </div>
+                        <div class="service-divider"></div>
+                        <p>Mockups de diseño personalizados que se alinean perfectamente con la estética de tu marca, porque cada detalle cuenta al mostrar el verdadero potencial de tu producto.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Scrolling service tags -->
+            <div class="services-marquee">
+                <div class="marquee-track marquee-slow">
+                    <div class="marquee-content">
+                        <span class="service-pill">Presentaciones</span>
+                        <span class="service-pill">Redacción</span>
+                        <span class="service-pill">Gráficos de Marca</span>
+                        <span class="service-pill">Migración de Marca</span>
+                        <span class="service-pill">Diseño de Empaque</span>
+                        <span class="service-pill">Branding</span>
+                        <span class="service-pill">Presentaciones</span>
+                        <span class="service-pill">Redacción</span>
+                        <span class="service-pill">Gráficos de Marca</span>
+                        <span class="service-pill">Migración de Marca</span>
+                        <span class="service-pill">Diseño de Empaque</span>
+                        <span class="service-pill">Branding</span>
+                    </div>
+                </div>
+                <div class="marquee-track marquee-slow marquee-reverse">
+                    <div class="marquee-content">
+                        <span class="service-pill">Optimización</span>
+                        <span class="service-pill">Páginas de Aterrizaje</span>
+                        <span class="service-pill">Redes Sociales</span>
+                        <span class="service-pill">Iconografía</span>
+                        <span class="service-pill">Visibilidad de Marca</span>
+                        <span class="service-pill">Integraciones de Marca</span>
+                        <span class="service-pill">Optimización</span>
+                        <span class="service-pill">Páginas de Aterrizaje</span>
+                        <span class="service-pill">Redes Sociales</span>
+                        <span class="service-pill">Iconografía</span>
+                        <span class="service-pill">Visibilidad de Marca</span>
+                        <span class="service-pill">Integraciones de Marca</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section class="testimonials" id="testimonials">
+        <div class="testimonials-container">
+            <div class="section-badge center" data-animate="fade-up">
+                <span class="badge-indicator"></span>
+                <span>Testimonios de Clientes</span>
+            </div>
+            <h2 class="section-title center" data-animate="fade-up" data-delay="100">Lo que dicen nuestros clientes</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card" data-animate="fade-up" data-delay="150">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"LumiQ transformó completamente nuestra identidad de marca. El equipo captó nuestra esencia y la convirtió en algo visual increíble."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">M</div>
+                        <div>
+                            <strong>María González</strong>
+                            <span>CEO, NovaTech</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-animate="fade-up" data-delay="250">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"Profesionales, creativos y puntuales. Nuestro packaging design fue exactamente lo que necesitábamos para destacar en el mercado."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">C</div>
+                        <div>
+                            <strong>Carlos Ramírez</strong>
+                            <span>Fundador, AromaVida</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-animate="fade-up" data-delay="350">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"La calidad del diseño y la atención al detalle es excepcional. Recomiendo LumiQ a cualquier empresa que quiera elevar su marca."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">A</div>
+                        <div>
+                            <strong>Ana Beltrán</strong>
+                            <span>Directora, Studio Flor</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section-border"></div>
+    </section>
+
+    <!-- ===================== CTA / CONTACT ===================== -->
+    <section class="cta-section" id="contact">
+        <div class="cta-container">
+            <div class="cta-glow"></div>
+            <h2 class="cta-title" data-animate="fade-up">¿Listo para elevar tu marca?</h2>
+            <p class="cta-subtitle" data-animate="fade-up" data-delay="100">
+                Agenda una llamada gratuita y hablemos sobre tu próximo proyecto.
+            </p>
+            <div class="cta-buttons" data-animate="fade-up" data-delay="200">
+                <a href="mailto:hello@lumiq.design" class="btn-glow btn-lg">
+                    <span class="btn-glow-bg"></span>
+                    <span class="btn-glow-text">Agenda una Llamada</span>
+                    <span class="btn-glow-shine"></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="logo-text">LumiQ</span>
+                    <p>Cada diseño hecho a tu medida.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Navegación</h4>
+                        <a href="#hero">Inicio</a>
+                        <a href="#projects">Proyectos</a>
+                        <a href="#servicios">Servicios</a>
+                        <a href="#contact">Contacto</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Redes</h4>
+                        <a href="#" target="_blank" rel="noopener">Instagram</a>
+                        <a href="#" target="_blank" rel="noopener">Behance</a>
+                        <a href="#" target="_blank" rel="noopener">Dribbble</a>
+                        <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <p>© 2025 LumiQ. Todos los derechos reservados.</p>
+                <p>Diseñado con pasión ✦</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lenis for Smooth Scrolling -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.39/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
